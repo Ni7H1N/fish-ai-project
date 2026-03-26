@@ -23,15 +23,30 @@ https://fish-ai-project.onrender.com
 
 ---
 
-## 🏗️ Project Structure
-Final-year-project-main/
-├── src/ # Application and ML pipeline
-├── models/ # Trained models
-├── data/ # Datasets
-├── reports/ # Generated reports
-├── tests/ # Testing scripts
-├── requirements.txt
-└── README.md
+## 🤖 How AI Works
+
+The system uses machine learning models trained on environmental and catch data.
+
+1. Environmental inputs are processed:
+   - Temperature
+   - Salinity
+   - Dissolved Oxygen
+   - Historical Catch
+
+2. Models used:
+   - Random Forest → main prediction
+   - Boosting → improved accuracy
+   - Hybrid → combined decision
+   - Juvenile Model → risk classification
+
+3. Output:
+   - Predicts fish availability
+   - Estimates catch quantity
+   - Classifies juvenile risk
+
+4. Decision Layer:
+   - Combines all outputs
+   - Suggests safe fishing zones if risk is high
 
 ---
 
