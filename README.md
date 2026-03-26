@@ -25,12 +25,11 @@ https://fish-ai-project.onrender.com
 
 ## 🏗️ Project Structure
 Final-year-project-main/
-│
-├── src/
-├── models/
-├── data/
-├── reports/
-├── tests/
+├── src/ # Application and ML pipeline
+├── models/ # Trained models
+├── data/ # Datasets
+├── reports/ # Generated reports
+├── tests/ # Testing scripts
 ├── requirements.txt
 └── README.md
 
