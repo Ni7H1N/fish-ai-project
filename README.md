@@ -83,17 +83,17 @@ Previous Catch: 80
 ### MEDIUM
 Latitude: 17.6  
 Longitude: 83.2  
-Temperature: 28  
-Salinity: 35  
+Temperature: 29  
+Salinity: 36  
 Dissolved Oxygen: 5.5  
-Previous Catch: 150  
+Previous Catch: 180  
 
 ---
 
 ### HIGH
 Latitude: 17.6  
 Longitude: 83.2  
-Temperature: 32  
+Temperature: 33  
 Salinity: 40  
 Dissolved Oxygen: 3.0  
 Previous Catch: 300  
