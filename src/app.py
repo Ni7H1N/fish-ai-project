@@ -384,7 +384,6 @@ button[role="tab"] {
 }
 
 button[role="tab"][aria-selected="true"] {
-    background: linear-gradient(135deg, rgba(15, 39, 66, 0.96), rgba(31, 122, 140, 0.96)) !important;
     color: white !important;
 }
 
@@ -858,6 +857,10 @@ div[role="radiogroup"] label:has(input:checked) * {
     .site-nav {
         margin-bottom: 0.85rem;
     }
+}
+/* FIX TAB UNDERLINE COLOR */
+div[data-baseweb="tab-highlight"] {
+    background-color: white !important;
 }
 </style>
 """,
