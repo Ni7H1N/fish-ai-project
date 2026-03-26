@@ -85,6 +85,18 @@ Previous Catch: 300
 
 ---
 
+## 📊 Outputs
+
+The system provides:
+
+- Fish Availability → YES / NO
+- Catch Quantity → Estimated in kg
+- Juvenile Risk → Low / Medium / High
+- Advisory → Fishing allowed / restricted
+- Safe Zone Suggestion → If risk is high
+
+---
+
 ## ▶️ Run Locally
 pip install -r requirements.txt  
 streamlit run src/app.py  
