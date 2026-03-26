@@ -355,10 +355,9 @@ textarea {
 [data-testid="stFormSubmitButton"] > button {
     border: none;
     border-radius: 999px;
-    color: #ffffff;
+    color: Black;
     font-weight: 700;
     letter-spacing: 0.01em;
-    background: linear-gradient(135deg, #0f2742 0%, #1f4e79 52%, #1f7a8c 100%);
     box-shadow: 0 12px 22px rgba(15, 39, 66, 0.22);
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
